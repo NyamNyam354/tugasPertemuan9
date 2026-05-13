@@ -7,18 +7,17 @@ public class cekGanjilGenap {
         System.out.print("Masukkan angka: ");
         angka = sc.nextInt();
 
-        int hasil = isGanjil(angka);
-        System.out.println("Hasil: " + (hasil == 1 ? "Genap" : "Ganjil"));
+        isGanjil(angka);
         sc.close();
     }
 
-    static int isGanjil(int angka) {
-        boolean hasil;
+    static boolean isGanjil(int angka) {
         if (angka % 2 == 0) {
-            hasil = true;
+            System.out.println("Angka " + angka + " adalah genap.");
+            return true;
         } else {
-            hasil = false;
+            System.out.println("Angka " + angka + " adalah ganjil.");
+            return false;
         }
-        return hasil ? 1 : 0;
     }
 }
